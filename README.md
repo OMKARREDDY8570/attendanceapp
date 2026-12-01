@@ -91,3 +91,11 @@ mits-attendance/
 | POST | `/api/telegram-subscribe` | `{roll, password, chat_id}` |
 | POST | `/api/telegram-unsubscribe` | `{roll}` |
 | POST | `/api/send-now` | `{roll, password}` |
+
+---
+
+## ❤️ Support My Work
+
+If you find this project useful, consider supporting its development.
+
+[![Donate with Razorpay](https://img.shields.io/badge/Donate-Razorpay-blue?style=for-the-badge&logo=razorpay)](https://razorpay.me/@omkarreddy)
